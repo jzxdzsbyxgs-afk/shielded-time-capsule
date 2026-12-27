@@ -1,0 +1,15 @@
+# Build & tool caches
+cache/
+out/
+node_modules/
+
+# Dry-run broadcasts & local secrets
+broadcast/*/dry-run/
+.env
+.env.*
+*.key
+*.secret
+
+# OS files
+.DS_Store
+Thumbs.db

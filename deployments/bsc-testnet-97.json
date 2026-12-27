@@ -1,0 +1,65 @@
+{
+  "project": "Shielded Time Capsule",
+  "version": "1.1.0",
+  "network": "BSC Testnet",
+  "chainId": 97,
+  "rpcUrl": "https://bsc-testnet-rpc.publicnode.com",
+  "flapSpecVersion": "pl-v1",
+  "flapLaunchKind": "Direct Launch (Pool Launch)",
+  "contracts": {
+    "BN254RingVerifier": "0x4c4f1e69241749bdF6734c054308968110479CbB",
+    "ShieldedCapsuleFactory": "0x312cfDa3DE1431fa8159461c3436Cf7Ac1Dc9B5E",
+    "ShieldedCapsuleVaultImpl": "0x19341301dfE6B10dd4968d5af40C310Af5265245",
+    "UpgradeableBeacon": "0x445f4d538269743586A3b44bcAD782238326818c",
+    "DemoToken_STCAP_7777": "0x32458bFD557b9AC217b214880B9C2Ad2CFFa7777",
+    "ShieldedCapsuleVaultProxy": "0x3e20Fcd8AC03879b0BdfBB5Afd535AdCb718D52E",
+    "FlapPortal": "0x000042108465206185A077Edc3F3fd2b49060000",
+    "FlapGuardian": "0x00004d58290854c5E9880F4b5B1993c6Ad8b0000",
+    "QuoteToken_FlapTestnetUSD": "0x190C989D5665a0e404B444b53CAE9AbCfb600157"
+  },
+  "vaultParameters": {
+    "ticketAmount": "100000000000000000000000",
+    "ticketAmountFormatted": "100,000 STCAP",
+    "epochDurationSeconds": 300,
+    "lockEpochs": 3,
+    "maxBatchDeposit": 50,
+    "maxBatchClaim": 10,
+    "maxBatchWithdraw": 10,
+    "maxRingSize": 16,
+    "protocolFeeBps": 0,
+    "maxRelayerFeeBps": 1000
+  },
+  "liveEvidenceTransactions": {
+    "deployVerifier": "0xa2a3ca8528fe35237a984ba93cb4ca28903218b7606e21e7ce51e0dcc2efadd0",
+    "deployFactory": "0xab24d9b945e28c34066241ee45962ad02a2c47a5054a28213f6b12ae7d0d2b40",
+    "launchTaxTokenV2_STCAP": "0x31ff6fa56e5c99dc799aee4775aa7dc7edbd97ae62ce7179e509c3cb4e273744",
+    "taxRevenueSync_101_62_USD": "0xb446430fb4db2c6c9c55a7d1234e741eb855ba499bead378d48585f8bcd38dbd",
+    "batchDeposit10Capsules": "0x5ed1119dddb01e6535fc7f19e3546bb5be9ace35b61076059194b0c142b64573",
+    "soloDividendClaim_1_capsule": "0x0c08e6dbb86f115d3f0cc9fb674a3c9cf368bdbf32b9c0fea6e0e6af284581aa",
+    "batchDividendClaim_4_capsules": "0x09ef15bf9f92e15107a5e5c265dbd877b674b28e02553f171c612e28bab98f58",
+    "batchDividendClaim_2_capsules": "0x6822c1b0ab04f4a7a1e424ae9c862c28cdea9e81aecab4add65a385c7c5967b4",
+    "batchDividendClaim_3_capsules": "0xa4276447893572c3b9012ab58d6541f4e659fca871d147cec72ba85206d1feb9"
+  },
+  "accountingSnapshot": {
+    "totalDepositedTickets": 10,
+    "totalReceivedQuoteWei": "101621354755140455658",
+    "totalPaidQuoteWei": "101621354755140455650",
+    "carryForwardDustWei": "8",
+    "note": "Exact conservation: totalPaidQuote + carryForwardQuote == totalReceivedQuote"
+  },
+  "priorV1_0_0PrincipalWithdrawalProof": {
+    "vaultProxy": "0xEfaabE1Df8082760c2a7BDc65e37600a4c7DB2c5",
+    "token": "0x2C875739F824297062c4695160d6D13124d67777",
+    "principalWithdrawnTx": "0x31676afc6629bf296c0c2deb5e19781621ac5262d0c5bf510706f2cc3daf625f"
+  },
+  "flapUiPackage": {
+    "artifactId": "vaultui_shielded-time-capsule_01MAPZHQSMH9YV8CQVP7YSPFZX",
+    "zipPath": "ui/shielded-time-capsule.zip",
+    "packageFormatVersion": 6,
+    "runtimePackage": "@flapsdk/vault-runtime@0.1.56",
+    "bytes": 38083,
+    "sha256": "b23a60deb0edb488e445e37996927110adb834578242991a67d1087062b76145",
+    "vaultCheck": { "blocking": 0, "warning": 0, "info": 0 },
+    "vaultE2e": { "passed": 12, "failed": 0, "chainId": 97 }
+  }
+}

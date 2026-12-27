@@ -1,0 +1,19 @@
+{
+  "artifactId": "vaultui_shielded-time-capsule_01MAPZHQSMH9YV8CQVP7YSPFZX",
+  "name": "Shielded Time Capsule",
+  "match": {
+    "bindings": [
+      {
+        "chainId": 97,
+        "factoryAddress": "0x312cfda3de1431fa8159461c3436cf7ac1dc9b5e",
+        "tokenAddresses": [
+          "0x32458bfd557b9ac217b214880b9c2ad2cffa7777"
+        ]
+      }
+    ]
+  },
+  "i18n": [
+    "en",
+    "zh"
+  ]
+}
